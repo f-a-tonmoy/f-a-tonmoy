@@ -20,10 +20,15 @@
 
 ### 💼 Work Experience
 
+**Research Assistant – CUNY Research Foundation** _(Dec 2025 – Present · New York, NY)_  
+- Developing an **agentic AI pipeline** using **RAG**, **LLMs**, and **MCP-connected tools** for natural language access to geoscience data.  
+- Bridging **domain expertise** and **AI engineering** to translate research requirements into interpretable AI solutions.  
+- Designing **vector databases**, **embedding pipelines**, and **LLM workflows** to support a production-ready research platform.
+
 **Data Evangelist Intern – DataCamp** _(Feb 2026 – May 2026 · New York, NY)_  
-- Building **scalable data pipelines** for multi-source data integration and validation.  
-- Developing **data applications and analytical workflows** to explore key metrics.  
-- Analyzing data to uncover **trends, patterns, and drivers** for decision-making.
+- Built **scalable data pipelines** for multi-source data integration and validation.  
+- Developed **data applications and analytical workflows** to explore key metrics.  
+- Analyzed data to uncover **trends, patterns, and drivers** for decision-making.
 
 **Data Analyst – The City College of New York** _(Oct 2025 – Feb 2026 · New York, NY)_  
 - Analyzed institutional data using **Excel, Tableau, and Python** to drive advising strategies.  

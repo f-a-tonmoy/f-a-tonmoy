@@ -20,6 +20,9 @@
 
 ### 💼 Work Experience
 
+**Data Analyst – The City College of New York** _(Jul 2026 – Present · New York, NY)_  
+- Continued institutional data analysis, advising insights, and engagement strategy.
+
 **Research Assistant – CUNY Research Foundation** _(Dec 2025 – Present · New York, NY)_  
 - Developing an **agentic AI pipeline** using **RAG**, **LLMs**, and **MCP-connected tools** for natural language access to geoscience data.  
 - Bridging **domain expertise** and **AI engineering** to translate research requirements into interpretable AI solutions.  
@@ -52,8 +55,6 @@ I have **hands-on research experience** across **depression detection**, **medic
 
 #### 📝 Papers Under Review
 - **Multimodal Learning in Medical Imaging: Methods & Clinical Application** – *Elsevier*  
-- **Explainable Token-Fusion Transformer for Drowsiness Recognition** – *Array Journal*  
-- **Adversarial Energy Latency Sponge Attack on Resource Constraint Devices: A Review** – *IEEE Internet of Things Journal*
 
 ---
 

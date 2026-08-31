@@ -20,8 +20,10 @@
 
 ### 💼 Work Experience
 
-**Data Analyst – The City College of New York** _(Jul 2026 – Present · New York, NY)_  
-- Continued institutional data analysis, advising insights, and engagement strategy.
+**Data Analyst – The City College of New York** _(Oct 2025 – Feb 2026, Jul 2026 – Present · New York, NY)_  
+- Analyze institutional data using **Excel, Tableau, and Python** to drive advising strategies.  
+- Conduct **surveys and retention studies** to identify behavioral patterns.  
+- Build **reports and dashboards** to improve data-driven decision-making.
 
 **Research Assistant – CUNY Research Foundation** _(Dec 2025 – Present · New York, NY)_  
 - Developing an **agentic AI pipeline** using **RAG**, **LLMs**, and **MCP-connected tools** for natural language access to geoscience data.  
@@ -32,11 +34,6 @@
 - Built **scalable data pipelines** for multi-source data integration and validation.  
 - Developed **data applications and analytical workflows** to explore key metrics.  
 - Analyzed data to uncover **trends, patterns, and drivers** for decision-making.
-
-**Data Analyst – The City College of New York** _(Oct 2025 – Feb 2026 · New York, NY)_  
-- Analyzed institutional data using **Excel, Tableau, and Python** to drive advising strategies.  
-- Conducted **surveys and retention studies** to identify behavioral patterns.  
-- Built **reports and dashboards** to improve data-driven decision-making.
 
 ---
 

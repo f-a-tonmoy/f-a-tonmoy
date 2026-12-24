@@ -26,7 +26,7 @@
 - Run **blinded, human-in-the-loop evaluations** of LLM outputs, measuring accuracy, bias, and **hallucination risk** for responsible use in a safety net health system.  
 - Translate evaluation results into clear findings for the research team, supporting **manuscript development** and **grant dissemination** on responsible LLM use in healthcare.
 
-**Data Science Intern, Tactorum** _(Oct 2026 - Dec 2026 · New York, NY)_  
+**Data Science Intern (ML), Tactorum** _(Oct 2026 - May 2027 · New York, NY)_  
 - Develop **deep-learning pose-estimation models** (PyTorch) that track body and facial keypoints in high-speed video, automating **pain behavior measurement** in preclinical research.  
 - Own the data side of model training, curating and validating **labeled datasets** with rigorous quality review to ensure model generalization across subjects and labs.  
 - Run and benchmark **training experiments** on cloud platforms, defining evaluation metrics and diagnosing failure modes to improve reliability.

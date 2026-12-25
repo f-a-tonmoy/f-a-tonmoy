@@ -21,15 +21,15 @@
 
 ### 💼 Work Experience
 
-**Data Core Intern (Healthcare Analytics), NYC Health + Hospitals** _(Oct 2026 - May 2027 · New York, NY)_  
-- Evaluate **commercial LLMs' capability to automate population health analytics**, including **health disparity detection** and report generation.  
-- Run **blinded, human-in-the-loop evaluations** of LLM outputs, measuring accuracy, bias, and **hallucination risk** for responsible use in a safety net health system.  
-- Translate evaluation results into clear findings for the research team, supporting **manuscript development** and **grant dissemination** on responsible LLM use in healthcare.
-
 **Data Science Intern (ML), Tactorum** _(Oct 2026 - May 2027 · New York, NY)_  
 - Develop **deep-learning pose-estimation models** (PyTorch) that track body and facial keypoints in high-speed video, automating **pain behavior measurement** in preclinical research.  
 - Own the data side of model training, curating and validating **labeled datasets** with rigorous quality review to ensure model generalization across subjects and labs.  
 - Run and benchmark **training experiments** on cloud platforms, defining evaluation metrics and diagnosing failure modes to improve reliability.
+
+**Data Core Intern (Healthcare Analytics), NYC Health + Hospitals** _(Oct 2026 - May 2027 · New York, NY)_  
+- Evaluate **commercial LLMs' capability to automate population health analytics**, including **health disparity detection** and report generation.  
+- Run **blinded, human-in-the-loop evaluations** of LLM outputs, measuring accuracy, bias, and **hallucination risk** for responsible use in a safety net health system.  
+- Translate evaluation results into clear findings for the research team, supporting **manuscript development** and **grant dissemination** on responsible LLM use in healthcare.
 
 **Research Assistant, CUNY Research Foundation** _(Dec 2025 - Present · New York, NY)_  
 - Develop an **agentic AI pipeline** using **RAG**, **LLMs**, and **MCP-connected tools** for natural language querying over complex geoscience databases, as part of an **NSF-funded** geoinformatics project.  
@@ -53,13 +53,13 @@
 I have **hands-on research experience** across **depression detection**, **medical imaging**, **multilingual medical text recognition**, **adversarial attacks on resource-constrained systems**, and **explainable AI**.
 
 #### 📚 Published Papers
-- **Explainable AI-Driven Hybrid Transfer Learning Framework for Accurate Skin Cancer Diagnosis** – *[Digital Health (SAGE)](https://journals.sagepub.com/doi/10.1177/20552076261438923)*
+- **Explainable AI-Driven Hybrid Deep Learning Framework for Accurate Skin Cancer Diagnosis** – *[Digital Health (SAGE)](https://journals.sagepub.com/doi/10.1177/20552076261438923)*
 - **Robust Dual-Site Cancer Screening via Multi-Scale Vision Transformer and Rapid Recognition Pipeline** – *[IEEE Xplore](https://ieeexplore.ieee.org/document/11504035)*
 - **Optimizing Energy Usage: Genetic Algorithms Leading the Charge Toward Sustainability** – *[Springer Nature](https://link.springer.com/chapter/10.1007/978-3-031-50887-5_9)*  
 - **Texture Feature-Based Colonic Polyp Detection Using Deep Learning Techniques** – *[Springer Nature](https://link.springer.com/chapter/10.1007/978-3-031-73324-6_2)*
 
 #### ✅ Accepted Papers
-- **A Lightweight Transformer Ensemble for Explainable Depression Emotion and Severity Detection** – *IEEE, 2025*  
+- **A Lightweight Transformer Ensemble for Explainable Depression Emotion and Severity Detection** – *IEEE*  
 
 #### 📝 Papers Under Review
 - **Multimodal Learning in Medical Imaging: Methods, Benchmarks, Evaluation, and Clinical Translation** – *Elsevier*  
